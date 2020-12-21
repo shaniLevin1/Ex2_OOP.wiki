@@ -10,7 +10,7 @@ contains 7 classes: CL_Pokemon, CL_Agent, Arena, Ex2.
 
 Tests:
 
-contains 5 junit: Edge_DataTest, Node_DataTest, DWGraph_DSTest, DWGraph_AlgoTest.
+contains 4 junit: Edge_DataTest, Node_DataTest, DWGraph_DSTest, DWGraph_AlgoTest.
 
 utils:
 
