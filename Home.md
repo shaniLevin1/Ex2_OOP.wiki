@@ -1,6 +1,6 @@
 # Welcome to the Ex2_OOP wiki! Our project contains 5 packages:
 
-![alt text](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pokemon.com%2F&psig=AOvVaw0zpD8vZVtEETLOfNw2ahp8&ust=1608668834904000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiN78f03-0CFQAAAAAdAAAAABAD)
+![alt text](https://i.ibb.co/HdSnWqF/Whats-App-Image-2020-12-21-at-22-29-01.jpg)
 
 api:
 
